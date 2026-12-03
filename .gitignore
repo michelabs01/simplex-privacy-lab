@@ -1,0 +1,16 @@
+# Dati e volumi Docker generati dai server (incluse chiavi private)
+data/
+certs/
+
+# Database locali dei client CLI (Alice e Bob)
+alice_db*
+bob_db*
+
+# Eseguibile del client CLI e file di test temporanei
+simplex-chat
+documento_segreto.txt
+archivio_riservato.bin
+
+# File di sistema
+.DS_Store
+Thumbs.db

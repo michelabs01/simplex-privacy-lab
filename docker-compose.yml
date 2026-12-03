@@ -1,0 +1,28 @@
+services:
+  smp-server:
+    image: simplexchat/smp-server:latest
+    container_name: simplex-smp
+    environment:
+      - ADDR=smp.local
+      - PASS=labpassword
+      - WEB_MANUAL=1
+    ports:
+      - "5223:5223"
+    volumes:
+      - ./data/smp/config:/etc/opt/simplex
+      - ./data/smp/logs:/var/opt/simplex
+
+  xftp-server:
+    image: simplexchat/xftp-server:latest
+    container_name: simplex-xftp
+    environment:
+      - ADDR=xftp.local
+      - PASS=labpassword
+      - QUOTA=1GB
+      - WEB_MANUAL=1
+    ports:
+      - "443:443"
+    volumes:
+      - ./data/xftp/config:/etc/opt/simplex-xftp
+      - ./data/xftp/logs:/var/opt/simplex-xftp
+      - ./data/xftp/files:/srv/xftp

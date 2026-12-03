@@ -1,0 +1,8 @@
+FROM ubuntu:24.04
+RUN apt-get update -qq && apt-get install -y -qq ca-certificates && rm -rf /var/lib/apt/lists/*
+COPY data/smp/config/ca.crt /usr/local/share/ca-certificates/smp-ca.crt
+COPY data/xftp/config/ca.crt /usr/local/share/ca-certificates/xftp-ca.crt
+RUN update-ca-certificates
+COPY simplex-chat /usr/local/bin/simplex-chat
+WORKDIR /lab
+ENTRYPOINT ["simplex-chat"]
