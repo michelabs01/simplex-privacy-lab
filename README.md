@@ -1,6 +1,6 @@
 # 🛡️ SimpleX Chat: Zero-ID Messaging & Self-Hosted Lab
 
-![Docker](https://shields.io)
+![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Security](https://img.shields.io/badge/Cryptography-Post--Quantum-00C853?style=for-the-badge&logo=letsencrypt&logoColor=white) ![Privacy](https://img.shields.io/badge/Identity-Zero--ID-111111?style=for-the-badge&logo=torproject&logoColor=white)
 ![Security](https://shields.io)
 ![Privacy](https://shields.io)
 
