@@ -181,3 +181,11 @@ Questo impedisce a qualsiasi osservatore passivo sulla rete (ISP, Wi-Fi pubblico
 * [SimpleX Messaging Protocol (SMP) — Specifiche Tecniche](https://github.com)
 * [SimpleX File Transfer Protocol (XFTP) — Architettura](https://simplex.chatblog/20230301-simplex-file-transfer-protocol.html)
 * [Audit di Sicurezza Indipendente — Trail of Bits](https://simplex.chatblog/20221108-simplex-chat-v4.2-security-audit-new-website.html)
+
+## 📱 Demo Mobile Android (RealMi vs Galaxy su Server Self-Hosted)
+
+Oltre ai client CLI su Docker, il laboratorio è stato testato con **due dispositivi Android virtuali affiancati** (`RealMi` e `Galaxy`) configurati per instradare tutto il traffico sul server SMP locale (`10.0.2.2`) senza numero di telefono, email o metadati identificativi:
+
+![Connessione Zero-ID via QR Code](assets/05-mobile-qr-pairing.png)
+
+![Chat E2EE Post-Quantum tra RealMi e Galaxy](assets/06-mobile-e2ee-chat.png)
